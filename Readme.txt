@@ -1,0 +1,1 @@
+I used a slider switch instead of a push button. When I turn the switch on, both lights turn on. The porch light stays on for 30 seconds, and the hallway light stays on for 60 seconds. I also made the program run only one time for each switch on. It waits until I turn the switch off before it can start again.
